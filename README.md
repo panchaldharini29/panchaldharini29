@@ -58,6 +58,7 @@ Windows | Networking | Troubleshooting
 - User management
 - Network troubleshooting
 
+<img src="https://skillicons.dev/icons?i=java,python,swift,react,php,laravel,mysql,git,docker,aws"/>
 
 ## 📈 GitHub Stats
 
